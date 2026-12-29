@@ -1,0 +1,14 @@
+{
+  "name": "gesop0n-profile-contrib",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate": "node src/generate.ts",
+    "generate:mock": "node src/generate.ts --mock",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3"
+  }
+}
